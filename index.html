@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header>
+    <div class="nav-container">
+      <a class="logo" href="index.html">Portfolio</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <nav id="mainNav">
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+        <button class="theme-toggle" id="themeToggle" type="button">Dark/Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Intro Card -->
+    <section class="card">
+      <h1>Portfolio — Computer Engineering Student</h1>
+      <p>
+        Welcome to my portfolio! I am a Computer Engineering student interested in
+        how hardware and software work together—from digital circuits and
+        microcontrollers to C programming and clean web design.
+      </p>
+      <a class="btn" href="about.html">Read More About Me</a>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="card">
+        <h3>1. Microcontroller Sensor Monitor</h3>
+        <p>
+          Programmed a microcontroller in C to read temperature and motion sensors
+          and send live measurements to a computer over a serial connection.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>2. Digital Logic Counter</h3>
+        <p>
+          Designed and tested a binary counter circuit to learn how clock signals,
+          flip-flops, and logic gates work together in hardware.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>3. Personal Portfolio Website</h3>
+        <p>
+          Built this simple, clean multi-page portfolio website using HTML and CSS
+          to share my Computer Engineering background and student projects.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Skills &amp; Tools</h2>
+      <div class="card">
+        <ul>
+          <li><strong>Languages:</strong> C, C++, Python, HTML, CSS</li>
+          <li><strong>Hardware:</strong> Arduino, STM32, Breadboards, Logic Gates</li>
+          <li><strong>Tools:</strong> Multimeter, Oscilloscope, Git, VS Code</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>
+          Feel free to reach out if you want to connect or talk about computer
+          engineering projects.
+        </p>
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:issy@gmail.com">issy@gmail.com</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Send me a message</h3>
+        <form id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name">
+          <span class="error" id="nameError"></span>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+          <span class="error" id="emailError"></span>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message"></textarea>
+          <span class="error" id="messageError"></span>
+
+          <button type="submit" class="submit-btn">Send message</button>
+          <p class="success" id="formSuccess" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Israel - Computer Engineering Student</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
